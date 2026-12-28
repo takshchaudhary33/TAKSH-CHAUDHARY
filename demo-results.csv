@@ -1,0 +1,10 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Demo input,accepted 2 rows,accepted 2 rows,PASS,All rows checked
+T02,Empty input,empty input,empty input,PASS,Zero rows
+T03,Negative count,row 1 invalid count or size,row 1 invalid count or size,PASS,Count -1 and size 100
+T04,Missing ID,row 1 missing field or extra column,row 1 missing field or extra column,PASS,Empty sample ID
+T05,Zero size,row 1 invalid count or size,row 1 invalid count or size,PASS,Size 0
+T06,Above total,row 1 invalid count or size,row 1 invalid count or size,PASS,Count 101 and size 100
+T07,Zero count,accepted 1 rows,accepted 1 rows,PASS,Count 0 and size 100
+T08,Fraction,row 1 non-integer count or size,row 1 non-integer count or size,PASS,Count 1.5
+T09,Unknown group,row 1 unknown condition,row 1 unknown condition,PASS,Group other

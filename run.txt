@@ -1,0 +1,4 @@
+9/9 checks passed
+sample_id 160 distinct
+gene_id 8 distinct
+{'comparison': 75, 'control': 85}
